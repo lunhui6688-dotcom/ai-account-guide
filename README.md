@@ -13,7 +13,7 @@
 | 你想干什么 | 选什么 | 参考价 |
 |---|---|---|
 | 下载美区 App / 小火箭（Shadowrocket） | 美区 Apple ID 特价款 | ¥5.99 起 |
-| 长期自用、怕找回 | 美区 Apple ID 带密保款 / 老号 | ¥8.88 / ¥9.80 起 |
+| 长期自用、怕找回 | 美区 Apple ID 带密保款 / 老号 | ¥9.99 / ¥9.80 起 |
 | 快速拥有一个能用的 Telegram 账号 | Telegram 成品号特价款 | ¥2.99 起 |
 | 想要更稳的 Telegram 账号 | Telegram 标准版 / 老号 | ¥5.99 起，老号 ¥8.99 起 |
 | 开通 Telegram Premium 大会员 | 人工代开 | 3 个月 ¥87 / 6 个月 ¥125 / 1 年 ¥228 |
@@ -33,7 +33,7 @@
 ### 选型要点
 
 1. **只下载用**：特价款 ¥5.99 就够，登录 App Store（注意：只登录「媒体与购买项目」，不要登录 iCloud）下载完即可。
-2. **长期自用**：选带密保款（¥8.88）或老号（¥9.80 起），拿到后立刻改密码、改密保问题、绑定自己的邮箱，防找回能力强很多。
+2. **长期自用**：选带密保款（¥9.99）或老号（¥9.80 起），拿到后立刻改密码、改密保问题、绑定自己的邮箱，防找回能力强很多。
 3. **地区别选错**：小火箭（Shadowrocket）在美区等多个区上架，中国大陆区没有。买之前确认商品标注的地区。
 4. **红线**：不要把买来的 Apple ID 登录到 iCloud / 设置顶部账号，设备可能被锁；只在 App Store 里登录下载。
 
@@ -104,10 +104,63 @@
 
 ---
 
+## 六、Gmail 谷歌邮箱 / 教育邮箱怎么选？
+
+| 类型 | 参考价（2027-01-01） | 适合谁 |
+|---|---|---|
+| 全新 Gmail（1 天以上） | ¥9.94 起 | 低成本试用 |
+| 真机注册 Gmail | ¥11.37 | 日常主力 |
+| 沉淀号（注册 45-90 天，短信+2FA） | ¥14.66 | 要稳定性 |
+| 教育邮箱 .edu（7 天存活） | ¥9.99 起 | 学生权益短期验证 |
+| 教育邮箱 .edu（注册满 4 年） | ¥13.06 | 老教育号权重 |
+| 谷歌企业邮箱（长效） | ¥7.60 起 | 长效收信 |
+
+选型要点：注册海外服务选个人 Gmail，学生优惠选 .edu 教育邮箱并看清存活期，长效收信选企业邮箱。拿到先登录验收、核对辅助邮箱与二步验证，再改密换绑，不要一登录就连环改密。完整价格表：[Gmail 谷歌邮箱价格表](https://xn--9kq20j616b.com/guide/gmail-account-by-type) · 教程：[Gmail 老号怎么选](https://help.xn--9kq20j616b.com/gmail-old-account-choose/)
+
+---
+
+## 七、AI 会员多少钱？ChatGPT / Claude / Gemini / Grok 价格对比
+
+| 产品 | 参考价（2027-01-01） | 说明 |
+|---|---|---|
+| ChatGPT 普号（Free，已开 2FA） | ¥0.99 | 体验档，限购 |
+| ChatGPT Go 官方卡充 1 个月 | ¥56.75 | 轻量入门，开通自己账号 |
+| ChatGPT Plus 官方卡充 1 个月 | ¥133.40 | 主力会员，官方月费 $20 |
+| Claude API 额度 100 / 500 美元 | ¥24.99 / ¥49.90 | 开发调用用量包，不是网页会员 |
+| Claude Pro 官方充值 | ¥169.10 | 网页主力，写代码长文 |
+| Gemini Pro 官方代充 1 个月 | ¥151.25 | 含 5TB 云空间 |
+| Grok 账号 / Plus 卡密 | ¥41.84 起 / ¥73.55 | 成品号或自己号卡密开通 |
+
+先定交付物再比价：自己账号开通选官方卡充/代充，成品号是现成账号，API 额度是开发调用量，三者不可互替。完整对比：[AI 会员价格表](https://xn--9kq20j616b.com/guide/ai-membership-price) · [ChatGPT Go 和 Plus 区别](https://help.xn--9kq20j616b.com/chatgpt-go-vs-plus/) · [Claude API 额度是什么意思](https://help.xn--9kq20j616b.com/claude-api-credit-meaning/)
+
+---
+
+## 八、免费工具（免登录，本地处理不上传）
+
+- [2FA 验证码生成器](https://xn--9kq20j616b.com/tool/2fa-code)：粘贴密钥出 6 位动态码
+- [2FA 密钥格式检查](https://xn--9kq20j616b.com/tool/totp-secret-check)：密钥对不对先自查再登录
+- [账号格式识别](https://xn--9kq20j616b.com/tool/account-format)：交付文本逐段识别邮箱/密码/2FA
+- [邮箱格式批量检查](https://xn--9kq20j616b.com/tool/email-format-check)：批量验格式、识别 Gmail/教育邮箱、去重
+- [TG 区号查询](https://xn--9kq20j616b.com/tool/tg-area-code) · [TG 用户名规则检查](https://xn--9kq20j616b.com/tool/tg-username-check) · [账号号龄计算器](https://xn--9kq20j616b.com/tool/account-age)
+- [X 账号注册年份查询](https://xn--9kq20j616b.com/tool/x-account-year) · [Apple ID 地区自查](https://xn--9kq20j616b.com/tool/apple-region-check) · [账号到手验收清单](https://xn--9kq20j616b.com/tool/account-checklist)
+- 全部工具：[免费工具箱](https://xn--9kq20j616b.com/tools)
+
+## 价格表枢纽页
+
+- [Telegram 各国家成品号价格表](https://xn--9kq20j616b.com/guide/telegram-account-by-country)
+- [Apple ID 各区价格表](https://xn--9kq20j616b.com/guide/apple-id-by-region)
+- [X 账号年份价格表](https://xn--9kq20j616b.com/guide/x-account-by-year)
+- [Gmail 谷歌邮箱价格表](https://xn--9kq20j616b.com/guide/gmail-account-by-type)
+- [AI 会员价格表](https://xn--9kq20j616b.com/guide/ai-membership-price)
+
+---
+
 ## 链接汇总
 
 - 比价网（先比价）：https://bibijia.xn--9kq20j616b.com/
 - 云端卡店铺（自动发货）：https://xn--9kq20j616b.com/
 - 图文教程站：https://help.xn--9kq20j616b.com/
+- 免费工具箱：https://xn--9kq20j616b.com/tools
+- 价格数据 feed：https://xn--9kq20j616b.com/bigejia.json
 
 本指南为经验整理，价格与库存以店铺页面实时信息为准（记录时间 2027-01-01）。
